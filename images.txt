@@ -1,1 +1,5 @@
-samanhappy/mcphub:latest
+mysql:8.4.13@sha256:a81d043930e51745522bd5c430961cf8286f0a23f0a9a2a6e0108f7ea71b0902
+laolupaojiao/easyshell-code-sandbox:2.0.8
+laolupaojiao/easyshell-web:2.0.8
+redis:7.4.12-alpine@sha256:7f7d30b7fdd09467bac58198a1f166dd69789d348d4fe859cccb20e0cf287fbe
+laolupaojiao/easyshell-server:2.0.8
